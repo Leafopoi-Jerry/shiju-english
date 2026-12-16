@@ -1,0 +1,108 @@
+{
+  "version": 1,
+  "lessons": [
+    {
+      "id": "example-new-lesson",
+      "day": 15,
+      "title": "The Photograph You Almost Missed",
+      "topic": "摄影与日常",
+      "level": "B1+",
+      "minutes": 15,
+      "intro": "原创学习短文 · 从一个普通场景里，练习发现细节。",
+      "paragraphs": [
+        {
+          "id": "p1",
+          "text": "On a quiet Sunday morning, Lin walked along a familiar river with his camera. He had hoped to find a dramatic sunrise, but the sky was flat and grey. After half an hour, he began to feel that the trip had been a waste of time. He checked his phone and considered going home before breakfast.",
+          "translation": "一个安静的周日早晨，林带着相机沿熟悉的河岸散步。他本想拍到壮丽的日出，天空却灰蒙蒙的。半小时后，他开始觉得这趟白来了。他看了看手机，考虑早餐前就回家。"
+        },
+        {
+          "id": "p2",
+          "text": "Then he noticed a small patch of light on the water. A woman was opening a tea shop across the path, and her yellow lamp was reflected in the river. Nothing about the scene was unusual. Yet the reflection moved gently whenever a bicycle passed over the nearby bridge. Lin stopped trying to find a perfect view and watched what was already there.",
+          "translation": "这时，他注意到水面上的一小片亮光。小路对面，一位女士正在开茶馆，黄色灯光映在河里。场景十分普通，但每当有自行车经过附近的桥，倒影就轻轻晃动。林不再寻找完美景色，转而观察眼前已有的一切。"
+        },
+        {
+          "id": "p3",
+          "text": "He took only a few photographs. Before each one, he waited for a change in the light or a small movement in the water. Later, he liked these quiet pictures more than many of his colourful travel photographs. They reminded him of how the morning had felt, rather than simply showing where he had been.",
+          "translation": "他只拍了几张照片。每次按下快门前，都等待光线变化或水面轻动。后来，比起许多色彩鲜艳的旅行照，他更喜欢这些安静的画面。它们让他想起那个早晨的感受，也记录了他到过的地方。"
+        },
+        {
+          "id": "p4",
+          "text": "The experience changed his next walk. Instead of planning every picture in advance, he left room for discovery. A familiar place could still offer something new if he gave it enough attention. His camera became a reason to slow down, and an ordinary morning became worth remembering.",
+          "translation": "这次经历改变了他之后的散步。他给偶然的发现留出空间。只要投入足够的注意，熟悉的地方仍会带来新意。相机成了放慢脚步的理由，一个平凡的早晨也变得值得记住。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "question": "Why did Lin initially consider leaving?",
+          "options": [
+            "He had forgotten his camera battery.",
+            "The weather did not match the scene he had imagined.",
+            "The tea shop was too crowded.",
+            "He had already taken enough photographs."
+          ],
+          "answer": 1,
+          "explanation": "第一段中，他期待 dramatic sunrise，实际天空 flat and grey，因此觉得行程浪费了时间。"
+        },
+        {
+          "id": "q2",
+          "question": "Which action best shows the change in Lin’s approach?",
+          "options": [
+            "He chose a more expensive camera.",
+            "He shared the pictures immediately.",
+            "He waited and observed small changes in an ordinary scene.",
+            "He decided to travel farther next time."
+          ],
+          "answer": 2,
+          "explanation": "第二、三段强调他开始观察已有场景，等待光线与水面的细微变化。"
+        }
+      ],
+      "vocabulary": [
+        {
+          "word": "familiar",
+          "meaning": "熟悉的",
+          "example": "A familiar place can still offer something new."
+        },
+        {
+          "word": "reflection",
+          "meaning": "倒影；反射",
+          "example": "The reflection moved gently on the water."
+        },
+        {
+          "word": "gently",
+          "meaning": "轻轻地；柔和地",
+          "example": "The leaves moved gently in the wind."
+        },
+        {
+          "word": "in advance",
+          "meaning": "提前",
+          "example": "He did not plan every picture in advance."
+        },
+        {
+          "word": "attention",
+          "meaning": "注意；专注",
+          "example": "Small details reward careful attention."
+        }
+      ],
+      "sources": [
+        {
+          "label": "OpenStax · Visual Rhetoric（视觉表达参考）",
+          "url": "https://openstax.org/books/writing-guide/pages/20-introduction"
+        }
+      ],
+      "writing": {
+        "title": "用一个细节支持感受",
+        "model": "A short walk can become memorable when we pay attention to a small detail. Last weekend, I stopped beside a quiet shop and watched the morning light fall across its window. I did not take many photographs, but I remembered the scene clearly. The experience showed me that enjoyment often begins with careful observation. Giving an ordinary place a little more time can change the way we feel about it.",
+        "translation": "只要留意一个小细节，短暂的散步也能令人难忘。上周末，我在一家安静的小店旁停下，观察晨光落在窗户上。我拍的照片不多，却清楚地记得那个场景。这段经历让我发现，快乐常常始于细心观察。多给一个普通地方一点时间，可能会改变我们的感受。",
+        "technique": "先写观点，再用“地点＋具体动作”举例，最后解释这件小事为什么支持观点。",
+        "prompt": "写 3–4 句，描述一个让你愿意停下来观察的普通场景，并说明它为什么吸引你。",
+        "starter": "An ordinary place I enjoy visiting is…",
+        "checklist": [
+          "我写了一个能让读者想象出来的细节。",
+          "例子与开头的观点有关。",
+          "我检查了过去经历中的动词时态。"
+        ]
+      }
+    }
+  ]
+}
